@@ -1,0 +1,10 @@
+bin/
+obj/
+TestResults/
+.idea/
+.vs/
+.vscode/
+*.user
+.DS_Store
+.claude/settings.local.json
+*.pdf

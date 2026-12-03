@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+.DS_Store
+.claude/settings.local.json
+# Local exports of the Markdown files; they go stale when the rules change.
+*.pdf
